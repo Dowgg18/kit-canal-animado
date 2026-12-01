@@ -1,0 +1,28 @@
+{
+  "name": "kit-canal-animado",
+  "private": true,
+  "type": "module",
+  "description": "Kit para criar um canal de shorts animados (2D ou 3D) de qualquer nicho, dirigido pelo Claude Code.",
+  "scripts": {
+    "estudio": "remotion studio src/index.ts",
+    "montar": "tsx src/cli/montar.ts",
+    "thumb": "tsx src/cli/thumb.ts",
+    "folha": "tsx src/cli/folha.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.539",
+    "@remotion/cli": "4.0.539",
+    "@remotion/google-fonts": "4.0.539",
+    "@remotion/renderer": "4.0.539",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.539"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

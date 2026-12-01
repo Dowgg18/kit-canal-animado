@@ -1,0 +1,93 @@
+---
+name: configurar-canal
+description: Configura um canal novo de shorts animados neste kit. Instala o que falta, entrevista o dono (nicho, público, formatos, estilo 2D ou 3D, personagens, vozes, cenários), escreve o canal.json, gera a folha do elenco para aprovação e prepara o primeiro episódio. Use quando não existir canal.json, ou quando o dono disser "quero começar meu canal", "configurar o canal", "mudar os personagens", "trocar a voz", "trocar para 3D/2D" ou "novo personagem".
+---
+
+# Configurar o canal
+
+O objetivo é sair desta conversa com um `canal.json` aprovado, uma folha do elenco que o dono gostou e o tema do primeiro episódio escolhido. Converse como um diretor de criação: proponha, mostre e deixe o dono escolher. Não despeje perguntas técnicas.
+
+Use a ferramenta de perguntas (AskUserQuestion) quando houver opções claras, com a sua recomendação em primeiro. Quando a resposta for livre (o nicho, o nome), pergunte em texto.
+
+## Passo 1. A máquina
+
+```
+python scripts/checar_maquina.py
+```
+
+- Se faltar pacote Python ou o `node_modules`, **peça licença** e rode `pip install -r requirements.txt` e `npm install`.
+- Se faltar programa (Python, Node, ffmpeg, Blender), explique em uma linha o que é e passe o link oficial (python.org, nodejs.org, ffmpeg.org, blender.org). No Windows, ofereça o `winget install` correspondente, mas só rode com o "sim" do dono.
+- Guarde a recomendação de estilo (2D ou 3D) para o passo 3.
+
+## Passo 2. Nicho, público e formato
+
+Pergunte, uma rodada por vez:
+
+1. **Sobre o que é o canal?** Exemplos para destravar: curiosidades de ciência, finanças para adolescentes, história, receitas, futebol, saúde, tecnologia, "E se...?", conselhos de relacionamento.
+2. **Para quem?** Idade e o que essa pessoa deseja ou teme. Lembre o dono: quem espalha shorts tem de 13 a 24 anos.
+3. **Idioma e plataformas** (padrão: português do Brasil; YouTube Shorts, TikTok e Instagram Reels).
+
+Depois **pesquise formatos que já viralizaram no nicho**: busque na web por "<nicho> shorts animação viral", "<nicho> tiktok animated", canais de referência e vídeos com milhões de views. Traga 3 ou 4 formatos com o nome, um exemplo real (link e views) e a estrutura em uma linha. Veja `guias/METODO.md` ("Formatos que funcionam") para os que já são comprovados. Deixe o dono escolher 1 ou 2 formatos principais.
+
+## Passo 3. Estilo: 2D ou 3D
+
+Mostre a diferença em uma frase cada, com a recomendação da máquina:
+
+- **2D (recomendado para começar):** personagens desenhados, render em segundos, roda em qualquer computador. Um episódio inteiro sai em minutos.
+- **3D:** personagens de "brinquedo" no Blender, mais impacto visual, mas cada tomada leva de 30 s a vários minutos para renderizar. Pede placa de vídeo boa.
+
+Os dois usam o mesmo roteiro e os mesmos personagens: dá para trocar depois mudando só o `estilo` no `canal.json`.
+
+## Passo 4. Personagens
+
+**Recomende de 2 a 3 personagens**, cada um com um papel claro (é o que dá ritmo ao diálogo):
+
+| Papel | Função | Exemplo |
+|---|---|---|
+| Narrador ou especialista | explica, seco e calmo | o professor, a médica, o chef |
+| Espectador | faz a pergunta que quem assiste está pensando | o aluno, a amiga curiosa |
+| Azarado (opcional) | faz tudo errado e se dá mal: o motor da piada | o amigo que gasta tudo, o vizinho |
+
+Para cada personagem, defina com o dono:
+- **Nome e papel.** Num formato "E se o [nome]...?", troque o nome a cada episódio.
+- **Visual** (campos de `visual` no `canal.json`): `pele`, `cabelo` (cor), `estilo_cabelo` (careca, curto, topete, longo, coque, cacheado, bone), `roupa` (camisa), `roupa2` (calça), `corpo` (feijao, quadrado, pera), `acessorio` (nenhum, oculos, bigode, barba, oculos_barba), `olhos` (cor), `altura` (0.85 a 1.15). Proponha cores que contrastem entre si e com os cenários.
+- **Voz.** Liste as vozes do idioma com `python -m edge_tts --list-voices` (filtre pelo código, ex.: `pt-BR`). O português do Brasil tem poucas vozes: diferencie pelo `tom` (ex.: `-8Hz` grave, `+14Hz` jovem) e pela `velocidade` (`+15%` a `+25%`). Gere uma amostra de cada para o dono ouvir:
+  ```
+  python -m edge_tts --voice pt-BR-AntonioNeural --rate=+15% --pitch=-8Hz --text "Uma frase do personagem" --write-media saida/voz-<chave>.mp3
+  ```
+  Abra a pasta `saida/` para ele ouvir. Voz paga (ElevenLabs, Fish Audio) soa melhor, mas só com o dono pedindo; nunca escreva chave de API em arquivo do repositório.
+- **Cor da legenda** (`cor_legenda`): uma por personagem, para quem assiste saber quem fala.
+
+**Personagens próprios.** Se o dono pedir um personagem famoso (de desenho, de jogo, de outro canal), explique o risco de remoção por direito autoral e proponha uma versão original "inspirada no papel".
+
+**Visual que o kit ainda não tem** (chapéu de chef, jaleco, orelha de bicho, rabo)? Acrescente no código. No 2D é um caso novo de SVG em `src/2d/Personagem2D.tsx`; no 3D é uma peça nova no `Boneco` de `blender/kit3d.py`. Depois, crie o campo no `visual`.
+
+## Passo 5. Cenários
+
+Os cenários base são: `quarto`, `rua`, `natureza`, `espaco`, `estudio`, `liso` e `imagem` (um fundo seu em `public/imagens/`). Cada um aceita cores: `ceu`, `ceu2`, `chao`, `parede`, `detalhe`.
+
+Ligue os cenários ao nicho com nomes próprios. Exemplo para culinária:
+```json
+"cenarios": { "cozinha": { "base": "quarto", "cores": { "parede": "#f4e3c1", "chao": "#c8553d" } } }
+```
+Se o nicho pede um cenário que não existe (cozinha de verdade, sala de aula, academia), crie uma base nova: copie uma base em `src/2d/Cenario2D.tsx` (2D) ou em `cenario()` de `blender/kit3d.py` (3D) e troque as formas. Comece com 2 ou 3 cenários: o canal ganha mais variando a encenação que os fundos.
+
+## Passo 6. Escrever o canal.json e mostrar a folha
+
+Use `canal.exemplo.json` como modelo. Campos: `nome`, `nicho`, `idioma`, `estilo`, `publico`, `cores` (`titulo`, `destaque`, `rotulo`), `personagens`, `cenarios`.
+
+Gere a folha do elenco e **mostre ao dono** (abra a imagem):
+- 2D: `npm run folha` → `saida/folha-personagens.png`
+- 3D: `blender -b -P blender/folha_personagens.py` → `saida/folha-personagens-3d.png` (o caminho do Blender sai no `checar_maquina.py`)
+
+Olhe a folha você também antes de mostrar: cabelo cobrindo olho, cores iguais entre dois personagens, roupa sumindo no fundo. Ajuste até o dono aprovar. **Só siga com o elenco aprovado.**
+
+## Passo 7. Fechar
+
+1. Escreva no topo de `REGRAS.md`, seção "Regras do meu canal", as decisões que valem para sempre (ex.: "- 2026-12-01: o Beto sempre se dá mal no fim. Por quê: é a piada do canal.").
+2. Proponha 3 temas para o primeiro episódio, no formato escolhido, e deixe o dono escolher.
+3. Siga para a skill `criar-episodio`.
+
+## Mudanças depois (personagem novo, troca de voz, troca de estilo)
+
+Edite o `canal.json`, gere a folha de novo e mostre. Episódios antigos não mudam sozinhos. Se o dono quiser um episódio antigo com o visual novo, rode o `preparar_episodio.py` e a montagem de novo (e, no 3D, o render).

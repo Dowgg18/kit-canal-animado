@@ -1,0 +1,20 @@
+node_modules/
+__pycache__/
+*.pyc
+
+# Tudo que o pipeline gera (dá para refazer a partir do roteiro)
+saida/
+postar/
+public/ep/
+public/sons/*.wav
+!public/sons/LEIA.md
+
+# Chaves e configurações locais
+.env
+.env.*
+.claude/settings.local.json
+
+# Lixo do sistema
+.DS_Store
+Thumbs.db
+blender.crash.txt

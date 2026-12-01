@@ -1,0 +1,424 @@
+{
+  "id": "exemplo-5-reais",
+  "canal": "canal.exemplo.json",
+  "titulo": "E se você guardasse 5 reais por dia?",
+  "titulo_capa": "5 REAIS POR DIA",
+  "descricao": "A conta que ninguém te mostrou na escola. Marca aquele amigo que gasta tudo no lanche.",
+  "hashtags": [
+    "dinheiro",
+    "financas",
+    "curiosidades",
+    "shorts"
+  ],
+  "formato": "E se...? com escada de tempo",
+  "referencia": "Formato 'E se...?' com degraus de tempo e virada no fim (ver guias/FORMATOS.md)",
+  "fatos": [
+    {
+      "afirmacao": "5 reais por dia somam 1.825 reais em 365 dias",
+      "fonte": "conta: 5 x 365"
+    },
+    {
+      "afirmacao": "Em 10 anos, sem juros, são 18.250 reais",
+      "fonte": "conta: 1.825 x 10"
+    }
+  ],
+  "thumb": {
+    "tomada": 9,
+    "segundo": 0.8,
+    "linhas": [
+      "5 REAIS",
+      "POR DIA",
+      "VIRA ISSO?"
+    ],
+    "destaque": [
+      2
+    ]
+  },
+  "tomadas": [
+    {
+      "id": 1,
+      "cenario": "estudio",
+      "camera": "medio",
+      "foco": "beto",
+      "personagens": [
+        {
+          "quem": "beto",
+          "pos": "centro",
+          "expressao": "feliz"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "emoji",
+          "valor": "💵",
+          "x": 850,
+          "y": 980,
+          "tamanho": 200,
+          "entra": 0.2
+        }
+      ],
+      "na_tela": "Beto segurando a nota de 5 reais, feliz",
+      "falas": [
+        {
+          "quem": "beto",
+          "texto": "Eu guardei cinco reais hoje."
+        }
+      ],
+      "sfx": [
+        {
+          "som": "pop",
+          "em": 0.2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "cenario": "estudio",
+      "camera": "close",
+      "foco": "professor",
+      "personagens": [
+        {
+          "quem": "professor",
+          "pos": "centro",
+          "expressao": "desconfiado"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "professor",
+          "texto": "Só isso? Então vamos ver no que dá."
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": 3,
+      "cenario": "quarto",
+      "camera": "medio",
+      "rotulo": "1 SEMANA",
+      "personagens": [
+        {
+          "quem": "beto",
+          "pos": "esquerda",
+          "acao": "comemorar",
+          "expressao": "feliz"
+        },
+        {
+          "quem": "lia",
+          "pos": "direita",
+          "expressao": "neutro"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "texto",
+          "valor": "R$ 35",
+          "x": 540,
+          "tamanho": 260,
+          "cor": "#9ef07a"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "beto",
+          "texto": "Uma semana: trinta e cinco reais!"
+        }
+      ],
+      "sfx": [
+        {
+          "som": "ding",
+          "em": 0.1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "cenario": "quarto",
+      "camera": "close",
+      "foco": "lia",
+      "personagens": [
+        {
+          "quem": "beto",
+          "pos": "esquerda"
+        },
+        {
+          "quem": "lia",
+          "pos": "direita",
+          "acao": "bracos_cruzados",
+          "expressao": "desconfiado"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "lia",
+          "texto": "Isso não paga nem um lanche."
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": 5,
+      "cenario": "rua",
+      "camera": "medio",
+      "rotulo": "1 MÊS",
+      "foco": "beto",
+      "personagens": [
+        {
+          "quem": "beto",
+          "pos": "esquerda",
+          "para": "centro",
+          "expressao": "feliz"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "texto",
+          "valor": "R$ 150",
+          "x": 540,
+          "tamanho": 260,
+          "cor": "#9ef07a"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "beto",
+          "texto": "Um mês: cento e cinquenta reais."
+        }
+      ],
+      "sfx": [
+        {
+          "som": "ding",
+          "em": 0.1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "cenario": "estudio",
+      "camera": "medio",
+      "rotulo": "1 ANO",
+      "foco": "professor",
+      "personagens": [
+        {
+          "quem": "professor",
+          "pos": "centro",
+          "acao": "apontar",
+          "expressao": "feliz"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "texto",
+          "valor": "R$ 1.825",
+          "x": 540,
+          "tamanho": 280,
+          "cor": "#9ef07a",
+          "anim": "cai"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "professor",
+          "texto": "Um ano: mil oitocentos e vinte e cinco reais."
+        }
+      ],
+      "sfx": [
+        {
+          "som": "boom",
+          "em": 0.3
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "cenario": "estudio",
+      "camera": "close",
+      "foco": "beto",
+      "personagens": [
+        {
+          "quem": "beto",
+          "pos": "centro",
+          "acao": "susto",
+          "expressao": "susto"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "emoji",
+          "valor": "📱",
+          "x": 850,
+          "y": 980,
+          "tamanho": 220,
+          "anim": "treme"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "beto",
+          "texto": "Dá pra comprar um celular!"
+        }
+      ],
+      "sfx": [
+        {
+          "som": "boing",
+          "em": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "cenario": "quarto",
+      "camera": "medio",
+      "foco": "lia",
+      "personagens": [
+        {
+          "quem": "lia",
+          "pos": "centro",
+          "acao": "pensar",
+          "expressao": "desconfiado"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "lia",
+          "texto": "E se ele não gastar nada por dez anos?"
+        }
+      ],
+      "sfx": [
+        {
+          "som": "suspense",
+          "em": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "cenario": "futuro",
+      "camera": "aberto",
+      "rotulo": "10 ANOS",
+      "personagens": [
+        {
+          "quem": "beto",
+          "pos": "centro",
+          "acao": "comemorar",
+          "expressao": "apaixonado"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "texto",
+          "valor": "R$ 18.250",
+          "x": 540,
+          "y": 560,
+          "tamanho": 300,
+          "cor": "#9ef07a",
+          "anim": "cresce"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "professor",
+          "texto": "Dez anos: dezoito mil duzentos e cinquenta reais."
+        }
+      ],
+      "sfx": [
+        {
+          "som": "sucesso",
+          "em": 0.2
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "cenario": "futuro",
+      "camera": "close",
+      "foco": "beto",
+      "personagens": [
+        {
+          "quem": "beto",
+          "pos": "centro",
+          "expressao": "feliz"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "beto",
+          "texto": "E isso sem render nem um centavo de juros."
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": 11,
+      "cenario": "estudio",
+      "camera": "medio",
+      "foco": "professor",
+      "personagens": [
+        {
+          "quem": "professor",
+          "pos": "esquerda",
+          "expressao": "neutro"
+        },
+        {
+          "quem": "beto",
+          "pos": "direita",
+          "acao": "tchau",
+          "expressao": "feliz"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "emoji",
+          "valor": "🍔",
+          "x": 850,
+          "y": 980,
+          "tamanho": 200,
+          "anim": "voa",
+          "entra": 0.6
+        }
+      ],
+      "falas": [
+        {
+          "quem": "professor",
+          "texto": "Ou você gasta tudo no lanche. Igual ele."
+        }
+      ],
+      "sfx": [
+        {
+          "som": "risadinha",
+          "em": "fim"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "cenario": "estudio",
+      "camera": "medio",
+      "foco": "beto",
+      "personagens": [
+        {
+          "quem": "beto",
+          "pos": "centro",
+          "expressao": "feliz"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "emoji",
+          "valor": "💵",
+          "x": 850,
+          "y": 980,
+          "tamanho": 200
+        }
+      ],
+      "na_tela": "volta ao quadro 1: o vídeo fecha em loop",
+      "falas": [
+        {
+          "quem": "beto",
+          "texto": "Marca o amigo que precisa ver isso."
+        }
+      ],
+      "sfx": []
+    }
+  ]
+}
