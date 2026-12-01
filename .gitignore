@@ -18,3 +18,7 @@ public/sons/*.wav
 .DS_Store
 Thumbs.db
 blender.crash.txt
+
+# Referências do dono (prints e fotos podem ter direito de terceiros)
+referencias/*
+!referencias/LEIA.md

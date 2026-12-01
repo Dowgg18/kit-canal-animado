@@ -25,6 +25,7 @@ Todos os comandos rodam na raiz do repositório. Use o `id` do episódio em min�
 
 ## 1. Tema e formato
 
+- **Olhe `referencias/` primeiro.** Se o dono mandou print ou link de um vídeo para este episódio (no chat ou na pasta), ele é o ponto de partida: decomponha esse vídeo. Imagem de um objeto ou lugar do episódio (o bolo, a piscina, a sala) serve de guia para o prop e o cenário.
 - **Parta de um vídeo que já viralizou** no formato escolhido para o canal (`guias/METODO.md`, "Formatos que funcionam"). Pesquise na web, anote o link, as views e a data, e decomponha o vídeo beat a beat: gancho, escada, virada, fim. **Copie a estrutura, nunca as falas.**
 - **O tema é desejo ou absurdo do público** do `canal.json`. Prefira temas que usem os cenários que já existem: cenário novo custa caro.
 - Proponha 3 temas, cada um com o gancho em uma frase afirmativa, e deixe o dono escolher.

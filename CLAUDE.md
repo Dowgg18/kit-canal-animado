@@ -18,6 +18,7 @@ Este repositório é um estúdio de shorts animados (2D ou 3D) de qualquer nicho
 ## Regras de trabalho
 
 - **Fale no idioma do canal** (`canal.json` → `idioma`; padrão português do Brasil), com palavras simples. O dono pode não ser programador: explique o que ele precisa decidir e esconda o resto.
+- **Referências em imagem:** o dono pode colar imagens no chat ou pôr em `referencias/`. Olhe todas antes de criar personagem, cenário ou roteiro, e guarde as do chat na pasta.
 - **Mostre antes de gastar tempo.** A folha do elenco e o roteiro são aprovados antes do render. Prévia antes do render 3D completo.
 - **Toda reclamação ou elogio do dono vira regra.** Ao fim da conversa (ou na hora), acrescente uma linha em `REGRAS.md`, na seção "Regras do meu canal", no formato `- AAAA-MM-DD: regra. Por quê: motivo.`. Antes de gravar, confira se ela já não existe.
 - **Bug com conserto novo** (algo que quebrou e você descobriu como arrumar) vai para a tabela de bugs da skill `revisar-e-entregar`.
@@ -33,6 +34,7 @@ Este repositório é um estúdio de shorts animados (2D ou 3D) de qualquer nicho
 | `canal.json` | O canal: nicho, estilo (2d/3d), personagens, vozes, cenários, cores |
 | `REGRAS.md` | Regras do método + regras aprendidas com o dono |
 | `guias/METODO.md` | O método completo: formatos, gancho, ritmo, direção, números |
+| `referencias/` | Imagens que o dono mandou: personagens, vídeos para copiar, lugares, cores. Leia antes de criar personagem, cenário ou roteiro |
 | `roteiros/` | `roteiro_<id>.md` (texto para o dono ler) e `episodios/<id>.json` (o que o pipeline lê) |
 | `scripts/` | Python: falas, sons, render 3D, revisão, entrega, checagem da máquina |
 | `src/` | Remotion: personagens e cenários 2D, legendas, montagem, thumb, folha do elenco |

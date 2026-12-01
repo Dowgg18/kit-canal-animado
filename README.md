@@ -29,10 +29,13 @@ Abra a pasta no Claude Code e escreva:
 
 O Claude vai:
 1. conferir o computador e instalar o que faltar (pedindo licença antes);
-2. perguntar o nicho e o público, e pesquisar formatos que já viralizaram nesse nicho;
-3. ajudar a escolher entre 2D e 3D;
-4. criar 2 ou 3 personagens com você (visual, papel e voz) e mostrar uma folha do elenco para aprovar;
-5. propor temas para o primeiro episódio.
+2. pedir suas referências em imagem (se tiver): desenho ou foto dos personagens, prints de vídeos que você quer copiar, lugares e cores;
+3. perguntar o nicho e o público, e pesquisar formatos que já viralizaram nesse nicho;
+4. ajudar a escolher entre 2D e 3D;
+5. criar 2 ou 3 personagens com você (visual, papel e voz) e mostrar uma folha do elenco para aprovar;
+6. propor temas para o primeiro episódio.
+
+**Dica:** antes de começar, jogue na pasta `referencias/` tudo o que inspira você (prints, desenhos, fotos). Também dá para colar a imagem direto no chat.
 
 Depois é só pedir: *"faz um vídeo sobre X"*, *"faz 3 vídeos pra semana"*, *"tá pronto?"*, *"que horas posto?"*.
 
@@ -70,6 +73,7 @@ você ─ pede ─▶ Claude Code ─ lê ─▶ skills + REGRAS.md + canal.json
 | Pasta | O que tem |
 |---|---|
 | `canal.json` | Seu canal (criado na configuração). `canal.exemplo.json` é o modelo |
+| `referencias/` | Suas imagens de referência (fica fora do git) |
 | `roteiros/` | Roteiros em texto e os JSONs dos episódios |
 | `src/` | Remotion: personagens e cenários 2D, legenda, montagem, capas |
 | `blender/` | 3D: personagem, cenários, câmera e render de cada tomada |
