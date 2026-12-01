@@ -9,11 +9,49 @@ O objetivo é sair desta conversa com um `canal.json` aprovado, uma folha do ele
 
 Use a ferramenta de perguntas (AskUserQuestion) quando houver opções claras, com a sua recomendação em primeiro. Quando a resposta for livre (o nicho, o nome), pergunte em texto.
 
-**Peça referências em imagem.** Uma imagem diz mais que dez perguntas, e você consegue ver imagens. Logo no começo, avise o dono:
+## Passo 0. Boas-vindas (sempre, antes de qualquer pergunta)
 
-> Se tiver referências, me manda: prints ou links de vídeos que você queria copiar, desenho ou foto de como imagina os personagens, e prints de lugares ou cores que você curte. Pode colar aqui no chat ou jogar na pasta `referencias/`.
+O dono pode nunca ter usado o Claude Code nem ter feito vídeo. Antes de perguntar qualquer coisa, explique o kit em poucas linhas e mostre o caminho. Mande algo assim, com as suas palavras e no idioma dele:
 
-Leia tudo o que estiver em `referencias/` (abra cada imagem) antes dos passos 2, 4 e 5. Imagem colada no chat: salve uma cópia em `referencias/` com um nome que diga o que é (ex.: `personagem-lia.png`, `video-gancho-zack.png`), para as próximas sessões também verem. Referência é opcional: se o dono não tiver nenhuma, siga com as perguntas.
+> **Bem-vindo ao seu estúdio de animação!** 🎬
+>
+> Aqui você não precisa saber editar nem programar. Você me diz o que quer e eu faço: roteiro, vozes, animação, legenda, capa e revisão. Você aprova e posta.
+>
+> **Como vai ser (uns 20 a 30 minutos, uma vez só):**
+> 1. Confiro se o seu computador tem tudo o que precisa.
+> 2. Você me conta sobre o que é o canal e para quem.
+> 3. Escolhemos o estilo: 2D (desenho, roda em qualquer PC) ou 3D (estilo brinquedo, precisa de placa de vídeo).
+> 4. Criamos 2 ou 3 personagens: visual, jeito e voz. Te mostro todos juntos para você aprovar.
+> 5. Escolhemos os cenários e as cores.
+> 6. Te dou 3 ideias para o primeiro vídeo.
+>
+> **Depois disso**, é só pedir "faz um vídeo sobre X". Toda vez que você reclamar ou elogiar algo, eu anoto como regra do canal, e os próximos vídeos já saem melhores.
+>
+> **Tem referências?** Desenho ou foto de como imagina os personagens, prints de vídeos que você queria fazer igual, cores e lugares que curte: cola aqui no chat ou joga na pasta `referencias/`. Não tem? Tudo bem, eu proponho.
+>
+> Bora? Primeiro vou dar uma olhada no seu computador.
+
+Mostre também como fica um vídeo pronto: abra `docs/quadros.jpg` (quadros do episódio de exemplo) e, se ele quiser ver o vídeo, rode o exemplo do README.
+
+Durante a configuração, diga em que etapa está ("Etapa 3 de 6: estilo") e faça **uma rodada de perguntas por vez**. Nunca mande uma lista de 10 perguntas de uma vez.
+
+## Roteiro das perguntas
+
+| Etapa | Pergunta | Como perguntar |
+|---|---|---|
+| 2 | Sobre o que é o canal? | Texto livre, com exemplos: curiosidades, finanças, receitas, futebol, saúde, história, "E se...?" |
+| 2 | Para quem? | Opções: "13 a 17 anos (Recomendado)", "18 a 24", "adultos", "crianças" |
+| 2 | Tem vídeos que você queria copiar? | Texto: links ou prints. Depois, traga você 3 ou 4 formatos que viralizaram no nicho e deixe ele escolher (opções, multiSelect) |
+| 3 | 2D ou 3D? | Opções, com a recomendação da máquina em primeiro. Abra `docs/elenco-2d.jpg` e `docs/elenco-3d.jpg` para ele ver a diferença |
+| 4 | Quantos personagens e quais papéis? | Proponha você 2 ou 3 papéis para o nicho (especialista, espectador, azarado) e peça o ok |
+| 4 | Como você imagina cada um? | Texto ou imagem. Sem ideia, proponha 2 opções de visual por personagem |
+| 4 | Gostou das vozes? | Gere as amostras e peça para ele ouvir; opções "aprovada", "mais grave", "mais aguda", "mais rápida" |
+| 5 | Onde as histórias acontecem? | Proponha 2 ou 3 cenários do nicho; opções, multiSelect |
+| 6 | Qual tema primeiro? | 3 temas com o gancho em uma frase; opções |
+
+Em toda pergunta com opções, deixe ele responder "você decide": nesse caso, escolha a recomendação e siga.
+
+**Referências em imagem.** Uma imagem diz mais que dez perguntas, e você consegue ver imagens: por isso as boas-vindas já pedem referências. Leia tudo o que estiver em `referencias/` (abra cada imagem) antes dos passos 2, 4 e 5. Imagem colada no chat: salve uma cópia em `referencias/` com um nome que diga o que é (ex.: `personagem-lia.png`, `video-gancho-zack.png`), para as próximas sessões também verem. Referência é opcional: se o dono não tiver nenhuma, siga com as perguntas.
 
 ## Como ler uma referência
 

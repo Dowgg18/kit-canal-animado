@@ -4,7 +4,7 @@ Este repositório é um estúdio de shorts animados (2D ou 3D) de qualquer nicho
 
 ## Primeira coisa em toda sessão
 
-1. **Não existe `canal.json`?** O canal ainda não foi configurado. Rode a skill **`configurar-canal`** antes de qualquer outra coisa, mesmo que o pedido seja "faz um vídeo".
+1. **Não existe `canal.json`?** O canal ainda não foi configurado e o dono provavelmente acabou de baixar o kit. Seja qual for a primeira mensagem ("oi", "como funciona?", "faz um vídeo"), rode a skill **`configurar-canal`** começando pelas boas-vindas (Passo 0): explique o kit em poucas linhas, mostre o caminho e só então pergunte.
 2. **Existe?** Leia o `canal.json` e o `REGRAS.md` inteiros antes de escrever qualquer roteiro.
 
 ## Qual skill usar

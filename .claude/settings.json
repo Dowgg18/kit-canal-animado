@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/*)",
+      "Bash(python -m edge_tts *)",
+      "Bash(npm run *)",
+      "Bash(npx tsc *)",
+      "Bash(ffmpeg *)",
+      "Bash(ffprobe *)",
+      "Bash(blender -b *)",
+      "PowerShell(python scripts/*)",
+      "PowerShell(python -m edge_tts *)",
+      "PowerShell(npm run *)",
+      "PowerShell(npx tsc *)",
+      "PowerShell(ffmpeg *)",
+      "PowerShell(ffprobe *)",
+      "PowerShell(blender -b *)"
+    ]
+  }
+}
